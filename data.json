@@ -1,0 +1,147 @@
+curl --location 'https://printrove-api.vizdale.com/api/order' \
+--header 'Content-Type: application/json' \
+--data '{
+    "products": [
+        {
+            "id": "684d4da32ab06c9f6188ce67",
+            "qty": 25,
+            "price": 120,
+            "sku" : "White S White Round neck tshirt",
+            "brandingImageUrl": "https://platformv2-frigate.s3.ap-south-1.amazonaws.com/thumbnails/aa0a65c5-abfd-4b9b-8482-f152f61176f3.png"
+        },
+         {
+            "id": "684d4da32ab06c9f6188ce67",
+            "qty": 25,
+            "price": 120,
+            "sku" : "White S White Round neck tshirt",
+            "brandingImageUrl": "https://platformv2-frigate.s3.ap-south-1.amazonaws.com/thumbnails/aa0a65c5-abfd-4b9b-8482-f152f61176f3.png"
+        },
+         {
+            "id": "684d4da32ab06c9f6188ce67",
+            "qty": 25,
+            "price": 120,
+            "sku" : "White S White Round neck tshirt",
+            "brandingImageUrl": "https://platformv2-frigate.s3.ap-south-1.amazonaws.com/thumbnails/aa0a65c5-abfd-4b9b-8482-f152f61176f3.png"
+        },
+         {
+            "id": "684d4da32ab06c9f6188ce67",
+            "qty": 25,
+            "price": 120,
+            "sku" : "White S White Round neck tshirt",
+            "brandingImageUrl": "https://platformv2-frigate.s3.ap-south-1.amazonaws.com/thumbnails/aa0a65c5-abfd-4b9b-8482-f152f61176f3.png"
+        },
+         {
+            "id": "684d4da32ab06c9f6188ce67",
+            "qty": 25,
+            "price": 120,
+            "sku" : "White S White Round neck tshirt",
+            "brandingImageUrl": "https://platformv2-frigate.s3.ap-south-1.amazonaws.com/thumbnails/aa0a65c5-abfd-4b9b-8482-f152f61176f3.png"
+        },
+         {
+            "id": "684d4da32ab06c9f6188ce67",
+            "qty": 25,
+            "price": 120,
+            "sku" : "White S White Round neck tshirt",
+            "brandingImageUrl": "https://platformv2-frigate.s3.ap-south-1.amazonaws.com/thumbnails/aa0a65c5-abfd-4b9b-8482-f152f61176f3.png"
+        },
+         {
+            "id": "684d4da32ab06c9f6188ce67",
+            "qty": 25,
+            "price": 120,
+            "sku" : "White S White Round neck tshirt",
+            "brandingImageUrl": "https://platformv2-frigate.s3.ap-south-1.amazonaws.com/thumbnails/aa0a65c5-abfd-4b9b-8482-f152f61176f3.png"
+        },
+         {
+            "id": "684d4da32ab06c9f6188ce67",
+            "qty": 25,
+            "price": 120,
+            "sku" : "White S White Round neck tshirt",
+            "brandingImageUrl": "https://platformv2-frigate.s3.ap-south-1.amazonaws.com/thumbnails/aa0a65c5-abfd-4b9b-8482-f152f61176f3.png"
+        },
+         {
+            "id": "684d4da32ab06c9f6188ce67",
+            "qty": 25,
+            "price": 120,
+            "sku" : "White S White Round neck tshirt",
+            "brandingImageUrl": "https://platformv2-frigate.s3.ap-south-1.amazonaws.com/thumbnails/aa0a65c5-abfd-4b9b-8482-f152f61176f3.png"
+        },
+         {
+            "id": "684d4da32ab06c9f6188ce67",
+            "qty": 25,
+            "price": 120,
+            "sku" : "White S White Round neck tshirt",
+            "brandingImageUrl": "https://platformv2-frigate.s3.ap-south-1.amazonaws.com/thumbnails/aa0a65c5-abfd-4b9b-8482-f152f61176f3.png"
+        },
+         {
+            "id": "684d4da32ab06c9f6188ce67",
+            "qty": 25,
+            "price": 120,
+            "sku" : "White S White Round neck tshirt",
+            "brandingImageUrl": "https://platformv2-frigate.s3.ap-south-1.amazonaws.com/thumbnails/aa0a65c5-abfd-4b9b-8482-f152f61176f3.png"
+        },
+         {
+            "id": "684d4da32ab06c9f6188ce67",
+            "qty": 25,
+            "price": 120,
+            "sku" : "White S White Round neck tshirt",
+            "brandingImageUrl": "https://platformv2-frigate.s3.ap-south-1.amazonaws.com/thumbnails/aa0a65c5-abfd-4b9b-8482-f152f61176f3.png"
+        },
+         {
+            "id": "684d4da32ab06c9f6188ce67",
+            "qty": 25,
+            "price": 120,
+            "sku" : "White S White Round neck tshirt",
+            "brandingImageUrl": "https://platformv2-frigate.s3.ap-south-1.amazonaws.com/thumbnails/aa0a65c5-abfd-4b9b-8482-f152f61176f3.png"
+        },
+         {
+            "id": "684d4da32ab06c9f6188ce67",
+            "qty": 25,
+            "price": 120,
+            "sku" : "White S White Round neck tshirt",
+            "brandingImageUrl": "https://platformv2-frigate.s3.ap-south-1.amazonaws.com/thumbnails/aa0a65c5-abfd-4b9b-8482-f152f61176f3.png"
+        },
+         {
+            "id": "684d4da32ab06c9f6188ce67",
+            "qty": 25,
+            "price": 120,
+            "sku" : "White S White Round neck tshirt",
+            "brandingImageUrl": "https://platformv2-frigate.s3.ap-south-1.amazonaws.com/thumbnails/aa0a65c5-abfd-4b9b-8482-f152f61176f3.png"
+        },
+         {
+            "id": "684d4da32ab06c9f6188ce67",
+            "qty": 25,
+            "price": 120,
+            "sku" : "White S White Round neck tshirt",
+            "brandingImageUrl": "https://platformv2-frigate.s3.ap-south-1.amazonaws.com/thumbnails/aa0a65c5-abfd-4b9b-8482-f152f61176f3.png"
+        },
+         {
+            "id": "684d4da32ab06c9f6188ce67",
+            "qty": 25,
+            "price": 120,
+            "sku" : "White S White Round neck tshirt",
+            "brandingImageUrl": "https://platformv2-frigate.s3.ap-south-1.amazonaws.com/thumbnails/aa0a65c5-abfd-4b9b-8482-f152f61176f3.png"
+        },
+         {
+            "id": "684d4da32ab06c9f6188ce67",
+            "qty": 25,
+            "price": 120,
+            "sku" : "White S White Round neck tshirt",
+            "brandingImageUrl": "https://platformv2-frigate.s3.ap-south-1.amazonaws.com/thumbnails/aa0a65c5-abfd-4b9b-8482-f152f61176f3.png"
+        }
+    ],
+    "shippingAddress": {
+        "fullName": "vignesh V",
+        "storeName": "Johns Shop",
+        "address1": "123 Main St",
+        "address2": "Apt 4B",
+        "landmark": "Near Central Park",
+        "country": "USA",
+        "state": "NY",
+        "city": "New York",
+        "zip": "10001"
+    },
+    "merchant": {
+        "id": "6831e61f2aad0c7057421664",
+        "name": "John Enterprises"
+    }
+}'
